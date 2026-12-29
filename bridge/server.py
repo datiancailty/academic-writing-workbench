@@ -28,6 +28,7 @@ ROUTES = {
     "gate/check": {"POST"},
     "disconnect": {"POST"},
 }
+PAGES_ORIGIN = "https://datiancailty.github.io"
 TOKEN_HEADER = "X-Bridge-Token"
 ALLOWED_HEADERS = {"content-type", TOKEN_HEADER.lower()}
 QUERIES = {"lang", "task", "preset", "state", "theme", "chapters", "evidence", "takeover"}
@@ -97,7 +98,7 @@ class LocalHTTP(ThreadingHTTPServer):
     block_on_close = True
     request_queue_size = 12
 
-    def __init__(self, port, workbench, allowed=()):
+    def __init__(self, port, workbench, allowed=(PAGES_ORIGIN,)):
         extra = {trusted_origin(item) for item in allowed}
         self._clients = set()
         self._clients_lock = threading.Lock()

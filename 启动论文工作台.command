@@ -32,4 +32,4 @@ for name in ("bridge", "scripts"):
 fi
 
 # 保留前台进程号与控制终端，退出清理由桥的 finally 执行。
-exec python3 -E -S -B -m bridge --port 8765
+exec python3 -E -S -B -m bridge --port 8765 --allowed-origin 'https://datiancailty.github.io'
