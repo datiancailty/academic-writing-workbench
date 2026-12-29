@@ -1,0 +1,169 @@
+{
+  "6.1": {
+    "stage": "6",
+    "edits": [
+      {
+        "at": "p4",
+        "zh": "将问题、证据、解释和结论依次配对，定位前提后置、悬空小节与同义重复。建议移段时同时指出原位依赖、目标位置和需改的交叉引用。",
+        "en": "Pair questions with evidence, interpretation and conclusions. Locate delayed premises, disconnected sections and repetition. For each move specify dependencies at the old location, its destination and the cross-references to update."
+      }
+    ],
+    "at": "p4",
+    "options": {
+      "W4": "diagnose",
+      "languageCheck": true
+    },
+    "style": "edit"
+  },
+  "6.2": {
+    "stage": "6",
+    "edits": [
+      {
+        "at": "p3.3",
+        "zh": "辨别口号式动词、口头转折、先否后肯的固定套式、机械分序和无增量复述。只有能指出缺失的动作、对象或关系才重写。直接引文、正式术语、规范条文和必要的步骤编号照原样保留。",
+        "en": "Identify slogan-like verbs, conversational pivots, formulaic negative-to-positive contrasts, mechanical sequencing and empty restatement. Revise where the action, subject or relationship is obscured. Preserve direct quotations, formal terms, standards clauses and necessary step numbering."
+      },
+      {
+        "at": "p3.6",
+        "zh": "先锁定术语与引文归属、否定范围、且或关系、比较符和限定强度。严格区分不增加与保持恒定、尚未观察与已经排除。",
+        "en": "First lock terminology and attribution, negation scope, logical conjunctions, comparison signs and qualification strength. A non-increase does not imply constancy. An unobserved effect has not been ruled out."
+      },
+      {
+        "at": "p3.7",
+        "zh": "7. 对疑似事实错误或过强结论，只在内部区分事实争议与语言问题。保留存疑原文，不擅改事实，也不在净稿内加评注。",
+        "en": "7. Distinguish factual uncertainties and overstatements from language issues internally. Preserve disputed wording without changing facts or adding editorial comments to the clean copy.",
+        "op": "replace",
+        "when": "clean"
+      },
+      {
+        "at": "p3.8",
+        "zh": "8. 核对数值的对象、时段、单位与情景，分清年度量和累计量、设计能力和实际量、模拟估计和观测。材料不足时沿用原有口径与限定，不补数，不新增待核标记。",
+        "en": "8. Check each number’s subject, period, unit and scenario. Distinguish annual from cumulative amounts, design capacity from actual amounts, and simulation estimates from observations. Preserve the original definitions and qualifiers when uncertain, without inventing values or adding review flags.",
+        "op": "replace",
+        "when": "clean"
+      },
+      {
+        "at": "p3.9",
+        "zh": "找出长修饰链的中心词和密集动宾中的实际动作，按原有条件拆开。逐句对回角色、动作、条件、指标和结论，再通读整段核对指代与承接。",
+        "en": "Find the head of each modifier chain and the action obscured by clusters of verb–object phrases. Separate clauses at their original conditions. Check actor, action, condition, measure and claim sentence by sentence, then reread for reference and flow."
+      },
+      {
+        "at": "p4",
+        "zh": "只输出一份可直接使用的净稿，保留原有段落职责。通用核查与诊断只在内部执行，不附标题、说明、对照或自检记录。事实存疑处保留原文及原有限定，不替作者裁决。若任务仅限语法，改动也只限语法。",
+        "en": "Return one clean passage ready to use, preserving each paragraph’s purpose. Keep general checks and diagnostics internal. Omit headings, commentary, comparisons and checklists. Keep disputed wording and its qualifications unchanged. For grammar-only work, correct grammar alone.",
+        "op": "replace",
+        "when": "clean"
+      },
+      {
+        "at": "p4",
+        "zh": "输出两版。第一版保留原论证次序，第二版在证据允许的范围内调整主张、条件与依据的组织，写清两版的实质结构差异。两版共用同一事实底稿，不能仅替换近义词。再给出少量原句、改句与理由，列确需作者核对的事项。只校语法时不改结构。",
+        "en": "Give two versions. Preserve the original reasoning order in the first. In the second reorganize claims, conditions and evidence where justified. Explain the substantive structural difference. Keep the same facts in both versions and avoid synonym-only variants. Give a few original/revised pairs with reasons and unresolved author checks. For grammar alone, leave structure intact.",
+        "op": "replace",
+        "when": "dual"
+      }
+    ],
+    "at": "p3.10",
+    "options": {
+      "W1": "prose",
+      "W2": "prose",
+      "W3": "paired",
+      "W4": "prose",
+      "languageCheck": true
+    },
+    "style": "edit",
+    "modes": [
+      "compare",
+      "clean",
+      "dual"
+    ]
+  },
+  "6.3": {
+    "stage": "6",
+    "edits": [
+      {
+        "at": "p3.5",
+        "zh": "定位连续的修饰链和密集动宾，只有主语或动作被遮蔽才局部拆解。",
+        "en": "Locate chains of modifiers and crowded verb–object sequences. Split only those that obscure the subject or action."
+      },
+      {
+        "at": "p4",
+        "zh": "先固定术语、数字、单位、引文、比较符、否定范围与科学限定。对口号动词、口头转折、先否后肯套式、机械分序、模糊指代和无增量复述，逐处说明它遮蔽了什么。直接引文、正式术语、规范条文与必要步骤编号豁免。只修有依据的局部，逐句回查并通读原段。",
+        "en": "First preserve terms, values, units, citations, comparison signs, the scope of negation and scientific qualifications. For slogans, conversational transitions, automatic contrasts, mechanical sequencing, vague references and empty repetition, identify what each obscures. Exempt direct quotations, official terms, standards clauses and essential step numbers. Make local edits only, then check each sentence and reread the passage.",
+        "op": "prepend"
+      }
+    ],
+    "at": "p5",
+    "options": {
+      "W1": "prose",
+      "W2": "prose",
+      "W3": "paired",
+      "W4": "prose",
+      "languageCheck": true
+    },
+    "style": "edit"
+  },
+  "6.4": {
+    "stage": "6",
+    "edits": [
+      {
+        "at": "p3",
+        "zh": "仅纠正可明确判定的语法、拼写、标点、格式或术语误排。不改句式、用词偏好、段落顺序或科学限定。体例仅作判断明显错排的依据。通用核查只作内部参考，无错时只输出上面的固定句。",
+        "en": "Correct only demonstrable errors of grammar, spelling, punctuation, formatting or typeset terminology. Preserve sentence structure, stylistic choices, paragraph order and scientific qualifications. Use style guidance only to identify clear errors. Keep any broader checks internal. With no errors, return exactly the sentence specified above."
+      }
+    ],
+    "at": "p3",
+    "options": {}
+  },
+  "6.5": {
+    "stage": "6",
+    "edits": [
+      {
+        "at": "p4",
+        "zh": "保留防止误解所必需的单层科学限定。删掉缺乏检验依据的“显著”，不能改成“无显著差异”。未达显著不证明等效，未观察到不等于不存在。逐项对回否定范围、比较基准与条件的且或关系。",
+        "en": "Retain the single scientific qualification needed to prevent misreading. Removing an unsupported claim of significance does not justify saying “no significant difference.” A nonsignificant test does not establish equivalence. Non-observation does not establish absence. Preserve negation scope, comparison baselines and logical conditions."
+      },
+      {
+        "at": "p5",
+        "zh": "待检查文本和核对材料若为同一段复本，标明缺少独立依据，不能用重复内容自证。",
+        "en": "If the text and supporting material duplicate one another, note the absence of independent evidence. Repetition cannot corroborate a claim."
+      }
+    ],
+    "at": "p4",
+    "options": {
+      "W4": "diagnose"
+    }
+  },
+  "6.6": {
+    "stage": "6",
+    "edits": [
+      {
+        "at": "p3",
+        "zh": "逐句配对术语、符号、比较符、否定范围和且或条件，维持可能、必须与尚未的强度。对照原段检查主语和代词的跨句指向，保留专名和引用位置。",
+        "en": "Align terminology, symbols, comparisons, negation and logical connectors sentence by sentence. Preserve the force of possibility, obligation and “not yet.” Recheck subjects and pronoun references across sentences against the original paragraph, retaining proper names and citation positions."
+      }
+    ],
+    "at": "p3",
+    "options": {
+      "W4": "translation"
+    }
+  },
+  "6.7": {
+    "stage": "6",
+    "edits": [
+      {
+        "at": "p3",
+        "zh": "每项独立分栏记录“已执行”“已独立复核”“作者已确认”。各栏分别给出可定位的记录、版本和范围，缺证据写待核，不从前一栏推定后一栏。复核须重新对照原始材料，注明分歧及受影响位置。",
+        "en": "For each item keep independent columns for action taken, independently checked, and author confirmed. Give the record, version and scope for each. Mark missing evidence pending without inferring one status from another. Recheck against original materials and note disagreements and affected locations."
+      },
+      {
+        "at": "p4",
+        "zh": "换版后旧确认只保留为历史索引，列出需要重新核验的触发条件与下一步。通用写作建议只作背景，严格只交接，不生成第二版改稿。",
+        "en": "After a version change, keep prior confirmations as historical references. List triggers for rechecking and the next step. Provide a handover index only, never a second revision."
+      }
+    ],
+    "at": "p3",
+    "options": {
+      "W4": "handover"
+    }
+  }
+}

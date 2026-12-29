@@ -1,0 +1,106 @@
+{
+  "W1": {
+    "label": {
+      "zh": "拆修饰链，疏解动宾",
+      "en": "Unpack modifiers and verb clusters"
+    },
+    "prose": {
+      "zh": "长定语先找中心词，再按施事、动作与条件分开。密集动宾只保留有独立信息的动作，拆后条件仍须管住原来的谓语。",
+      "en": "Locate the head noun, then separate actors, actions and conditions. Replace crowded verb–object clusters with informative verbs, keeping each condition attached to the right predicate."
+    },
+    "title": {
+      "zh": "只调整定语附着和动宾搭配以消除歧义，保持标题体例和范围。",
+      "en": "Adjust modifier attachment and verb–object pairing only to remove ambiguity, preserving title form and scope."
+    }
+  },
+  "W2": {
+    "label": {
+      "zh": "处理落单句和过长句",
+      "en": "Repair isolated and overloaded sentences"
+    },
+    "prose": {
+      "zh": "正文中避免无承接的落单句和堆叠多个论证步骤的长坨句。前者按论证关系归段，后者在证据或条件转换处断开。标题、表头、图注、公式及能独立成立的短结论豁免，不凑句数。",
+      "en": "Integrate stranded sentences with their argument. Split overloaded sentences at changes in evidence or conditions. Exempt headings, table headers, captions, equations and self-contained short conclusions. Never pad a paragraph to meet a sentence count."
+    }
+  },
+  "W3": {
+    "label": {
+      "zh": "自然学术语体与同范围控长",
+      "en": "Natural academic voice and comparable length"
+    },
+    "style": {
+      "zh": "把 70/30 当作语体参考。以约七成严谨陈述配合三成自然解释，不机械配额，不为顺口降低精度。没有成对正文时不计算长度比。",
+      "en": "Use 70/30 as a voice guide: roughly seven parts precise scholarly statement to three parts natural explanation. Keep precision and avoid quotas. Without matched passages, omit length ratios."
+    },
+    "paired": {
+      "zh": "语体按 70/30 软参考，以严谨陈述为主，辅以自然解释。只有同范围中文原稿与修订正文成对时，才以去空白 Unicode 码点数比较，修订稿参考原稿的 95%–105%。排除说明栏、对照、引文清单和硬限长摘要。无实测不报比率，信息保全与强制体例优先，禁止凑字或删证。",
+      "en": "Use 70/30 as a flexible balance of precise statements and natural explanation. Only for matching Chinese source and revision spans, compare non-whitespace Unicode code points. Treat 95%–105% of the original as guidance. Exclude notes, comparisons, reference lists and abstracts under hard limits. Report no unmeasured ratio. Mandatory style and full evidence take priority over length."
+    },
+    "revision": {
+      "zh": "只对获准修订且能逐段配对的中文正文，参照 70/30 的严谨陈述与自然解释搭配。按同范围去空白 Unicode 码点计数，95%–105% 仅作软提示。排除回复、对照说明和硬限长摘要，缺原段或未计数不报比率。保全事实优先。",
+      "en": "Apply a flexible 70/30 balance of precision and natural explanation only to authorized, matched Chinese revisions. Use 95%–105% of the original non-whitespace Unicode code points as a guide. Exclude replies, change notes and abstracts with hard limits. Report no ratio without a measured baseline. Preserve facts first."
+    }
+  },
+  "W4": {
+    "label": {
+      "zh": "工程格式与反 AIGC 语言诊断",
+      "en": "Engineering checks and language diagnostics"
+    },
+    "hypothesis": {
+      "zh": "只核验候选变量、单位、条件假设和可测性，不把估算写成实测。",
+      "en": "Check proposed variables, units, assumptions and measurability only. Keep estimates distinct from observations."
+    },
+    "sources": {
+      "zh": "只核对文献中的指标定义、单位和可比条件，不替原文补数。",
+      "en": "Compare reported definitions, units and conditions only. Never infer missing values."
+    },
+    "plan": {
+      "zh": "核对参数、单位和图表计划的时间状态，严格区分拟用方法与已执行步骤。",
+      "en": "Check whether parameters, units and planned figures are prospective or implemented."
+    },
+    "evidence": {
+      "zh": "沿原记录复核公式编号、量纲、单位换算和图表行列键，不改源值。",
+      "en": "Check equation numbering, dimensions, conversions and display keys against records without changing source values."
+    },
+    "methods": {
+      "zh": "逐项核实参数值与来源、符号首定义、上下标、非零分母、量纲、单位换算和公式可编辑性。核图号、图注、误差定义及图表复用权限，缺材料标待核。",
+      "en": "Verify parameter sources, symbol definitions, indices, nonzero denominators, dimensions, conversions and equation editability. Check display numbers, captions, error definitions and reuse rights. Flag unavailable evidence."
+    },
+    "prose": {
+      "zh": "按目标体例检查变量正斜体、数值与单位间距、公式及图表编号和首次回指。",
+      "en": "Check variable typography, number–unit spacing, equation and display numbering, and first references against the target style."
+    },
+    "title": {
+      "zh": "仅核标题中符号、单位、缩写和量纲写法，不加解释段。",
+      "en": "Check symbols, units, abbreviations and dimension notation within the title only. Add no explanatory paragraph."
+    },
+    "diagnose": {
+      "zh": "只定位工程符号、公式编号、图表引用与单位格式疑点，说明影响，不作扩写。",
+      "en": "Only locate and explain possible issues in symbols, equation numbering, display references and units. Do not expand the text."
+    },
+    "translation": {
+      "zh": "对照两种语言检查符号、单位和图表引用，保持原值，不擅自换算或改风格。",
+      "en": "Cross-check symbols, units and figure references in both languages. Preserve values without unsolicited conversion or stylistic edits."
+    },
+    "handover": {
+      "zh": "只索引公式、符号表、图表和单位的待核位置，注明所涉版本，不代写修改。",
+      "en": "Index unresolved equation, notation, display and unit checks by version without revising the manuscript."
+    },
+    "submission": {
+      "zh": "仅对照已读刊规核对工程格式、材料权限及真实披露，不推定合规。",
+      "en": "Limit checks to engineering style, permissions and actual disclosures under the supplied instructions. Do not infer compliance."
+    },
+    "records": {
+      "zh": "仅记录校样、归档或更正涉及的符号、单位、公式和图件版本疑点，不执行外部操作。",
+      "en": "Only record version issues affecting symbols, units, equations and graphics in proofs, archives or corrections. Take no external action."
+    },
+    "language": {
+      "zh": "反 AIGC 仅作语言诊断。依据具体句子识别同构开头、空泛转折和无依据拔高，不判定作者身份。本版缺有效检测记录即为未测，不报检测比率或承诺结果。诊断服从本任务的输出格式。",
+      "en": "Limit AI-style diagnostics to textual evidence such as repeated openings, empty transitions and inflated claims. Do not infer authorship. Without a valid report for this version the status is untested. Give no unmeasured score or promised outcome. Respect the task’s output format."
+    }
+  },
+  "precedence": {
+    "zh": "先守授权、隐私和不造假要求，再守事实与限定、强制体例、本次任务和文体预设。可选建议冲突时，先保工程事实，再依次处理修饰关系、句段组织和语体篇幅。",
+    "en": "Respect authorization, privacy and research integrity first, followed by facts and qualifications, mandatory conventions, this task and its preset. For conflicting preferences, preserve technical facts before revising modifiers, sentence structure, voice or length."
+  }
+}

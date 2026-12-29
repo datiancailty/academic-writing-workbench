@@ -1,0 +1,69 @@
+{
+  "4.1": {
+    "stage": "4",
+    "edits": [
+      {
+        "at": "p4",
+        "zh": "为每条主张指定稳定的记录标识并记录所依据的版本、片段和处理日期，若来源或步骤缺失就标为待补，不用相邻记录推断。",
+        "en": "Give each claim a stable record identifier and record the source version, passage, and processing date. Mark missing sources or steps as outstanding rather than inferring them from nearby records."
+      }
+    ],
+    "at": "p4",
+    "options": {
+      "W4": "evidence"
+    },
+    "style": "evidence"
+  },
+  "4.2": {
+    "stage": "4",
+    "edits": [
+      {
+        "at": "p3",
+        "zh": "把数值绑定到对象、时段、情景、单位和分母。区分百分比与百分点、标准差与标准误、实测与模拟。按原记录回放一次从输入到结论的推导，检查换算、舍入与量纲。",
+        "en": "Link each value to its subject, period, scenario, unit and denominator. Distinguish percentages from percentage points, standard deviation from standard error, and observations from simulations. Trace one derivation from inputs to claim, checking conversion, rounding and dimensions."
+      },
+      {
+        "at": "p4",
+        "zh": "分母可能为零、关键步骤缺失或口径不同的比较单列待核，说明这会阻断哪项推断。",
+        "en": "Flag comparisons with a possibly zero denominator, a missing step or incompatible definitions and identify the inference each gap prevents."
+      }
+    ],
+    "at": "p3",
+    "options": {
+      "W4": "evidence"
+    },
+    "style": "evidence"
+  },
+  "4.3": {
+    "stage": "4",
+    "edits": [
+      {
+        "at": "p3",
+        "zh": "先给每幅图或表指定一句可检验的主张。按最终版心检查字号、分辨率、线型和流程箭头，排查标注组合能否识别个人。误差棒须说明统计量、样本基数和重复层级。",
+        "en": "Assign one testable claim to each display. At print size inspect type, resolution, line styles and flow arrows. Check whether combined labels identify individuals. Define the error statistic, sample base and replication unit for error bars."
+      },
+      {
+        "at": "p3",
+        "ref": "graphic"
+      },
+      {
+        "at": "p4",
+        "zh": "将图中各值逐一对回表格行列，核对对象、时段、情景、单位和分母。误差项须分清 SD 与 SE，量值须分清容积、流率和累计量，实测与模拟分别标示。",
+        "en": "Trace plotted values to table cells by subject, period, scenario, unit and denominator. Label variability as SD or SE as appropriate, distinguish volume, flow rate and cumulative amount, and mark observations separately from simulations."
+      },
+      {
+        "at": "p4",
+        "ref": "formula"
+      },
+      {
+        "at": "p4",
+        "ref": "sync"
+      }
+    ],
+    "at": "p3",
+    "options": {
+      "W4": "evidence"
+    },
+    "style": "evidence"
+  }
+}

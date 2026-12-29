@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="zh-CN" data-kraft-theme="paper">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="@@POLICY@@">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4eee2">
+<title>论文写作工作台</title>
+<!--
+@@LICENSE@@
+-->
+<style>@@STYLE@@</style>
+</head>
+<body>
+<header class="mast">
+  <div class="brand">
+    <svg width="33" height="33" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+      <path d="M4 6h10l4 3 4-3h10v23H22l-4 3-4-3H4z" fill="currentColor"/>
+      <path d="M18 10v18M8 12h6m-6 5h6m-6 5h4m10-10h6m-6 5h6m-6 5h4" stroke="#fff9ef" stroke-width="1.6" stroke-linecap="round"/>
+    </svg>
+    <strong id="brandName">论文写作工作台</strong>
+  </div>
+  <div class="bridge-bar">
+    <small id="offline" role="status">离线 · 仅复制提示词</small>
+    <button type="button" id="connect" aria-expanded="false" aria-controls="pairPanel">连接本地桥</button>
+    <button type="button" id="historyOpen" hidden>运行历史</button>
+  </div>
+  <div class="mast-tools">
+    <button type="button" id="menu" aria-controls="rail" aria-expanded="false">目录</button>
+    <button type="button" id="locate" aria-controls="diagnosis">写作阶段</button>
+    <button type="button" id="language">EN</button>
+  </div>
+</header>
+<section id="pairPanel" class="pair-panel" aria-labelledby="pairTitle" hidden>
+  <div class="row spread"><h2 id="pairTitle">本机配对</h2><button id="pairClose" type="button" aria-label="关闭">×</button></div>
+  <p id="pairInfo">只在受信任的页面配对。浏览器可能会询问本地网络访问权限，拒绝后仍可离线复制。</p>
+  <p class="quiet" id="pairOrigin"></p>
+  <div class="pair-fields">
+    <label><span id="portLabel">回环端口</span><input id="bridgePort" type="text" inputmode="numeric" maxlength="5" value="8765" autocomplete="off"></label>
+    <label><span id="codeLabel">终端配对码</span><input id="pairCode" type="password" maxlength="60" autocomplete="off" spellcheck="false" autocapitalize="none"></label>
+    <button type="button" id="pairSubmit" class="filled">配对并连接</button>
+  </div>
+  <p id="pairStatus" class="message" role="status"></p>
+</section>
+<main>
+  <aside id="rail">
+    <div class="rail-title"><h2 id="navTitle">任务目录</h2><span id="resultCount"></span></div>
+    <div class="search-wrap">
+      <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="m12 12 5 5" stroke-linecap="round"/></svg>
+      <input type="search" id="search" placeholder="搜索任务或关键词" autocomplete="off">
+      <kbd>/</kbd>
+    </div>
+    <nav id="navigation"></nav>
+    <div class="additions">
+      <h3 id="additionTitle">独立任务</h3>
+      <div id="additionLinks"></div>
+    </div>
+  </aside>
+  <section class="desk" aria-labelledby="heading">
+    <div id="diagnosis" class="side-note" hidden></div>
+    <div id="demo" class="side-note" hidden></div>
+    <div class="intro">
+      <div>
+        <div class="kicker" id="chapter"></div>
+        <h1 id="heading">载入写作任务…</h1>
+      </div>
+      <div id="modes" class="segments" role="group"></div>
+    </div>
+    <p id="drift" class="notice" role="alert" hidden></p>
+    <div class="controls" id="layers">
+      <div class="row" id="presetRow"><strong id="presetTitle"></strong><div class="choices" id="presets" role="group"></div></div>
+      <div class="row" id="variantRow" hidden><strong id="variantTitle"></strong><div class="choices" id="variants" role="group"></div></div>
+      <div id="personal">
+        <div class="row"><strong id="switchTitle"></strong><span id="switchNote" class="quiet"></span></div>
+        <div id="switches"></div>
+      </div>
+    </div>
+    <div class="form-heading">
+      <h2 id="formTitle">写作材料</h2>
+      <div class="text-actions"><button type="button" id="sample"></button><button type="button" id="clear"></button></div>
+    </div>
+    <div class="entry-options" id="entryOptions">
+      <label><input type="checkbox" id="raw"><span id="rawLabel"></span></label>
+      <label><input type="checkbox" id="extra"><span id="extraLabel"></span></label>
+    </div>
+    <div id="importRow">
+      <button type="button" id="importFile"></button>
+      <select id="importSelect" hidden></select>
+      <div id="destination"></div>
+      <input type="file" id="file" accept=".txt,.md,.csv,.docx,.pdf" hidden>
+    </div>
+    <p id="inputStatus" class="message" role="status"></p>
+    <div id="fields"></div>
+    <p id="privacy" class="quiet"></p>
+    <section class="online-card" aria-labelledby="localTitle">
+      <div class="row spread"><h2 id="localTitle">本机审阅</h2><button id="jumpReview" class="link-button" type="button" hidden>查看审阅 ↓</button></div>
+      <div class="row engines" role="group" aria-labelledby="localTitle">
+        <button type="button" id="engineCopy" aria-pressed="true">仅复制提示词</button>
+        <button type="button" class="engine" id="engineCodex" aria-pressed="false" disabled>Codex</button>
+        <button type="button" class="engine" id="engineGemini" aria-pressed="false" disabled>Gemini</button>
+      </div>
+      <p id="engineSummary" class="quiet"></p>
+      <div id="connectedTools" hidden>
+        <div class="row scope-tools">
+          <label><span id="slotLabel">审阅槽位</span><select id="scopeSlot"></select></label>
+          <button type="button" id="useSelection">采用选区</button>
+          <button type="button" id="useWhole">整槽</button>
+        </div>
+        <p class="quiet" id="scopeInfo" role="status"></p>
+        <div id="factFields"></div>
+        <details class="suboptions" id="moreFacts">
+          <summary id="optionalTitle">核查依据与附加检查</summary>
+          <label class="stack"><span id="termLabel">正式术语（每行一个，须同时见于两稿）</span><textarea rows="2" id="formalTerms" autocomplete="off" spellcheck="false"></textarea></label>
+          <label class="stack" id="idsRow"><span id="idsLabel">已核文献编号（每行一个）</span><textarea rows="2" id="allowedIds" autocomplete="off" spellcheck="false"></textarea></label>
+          <label><input type="checkbox" id="isReview"><span id="reviewLabel">本范围属于文献综述</span></label>
+          <label><input type="checkbox" id="doNumbers"><span id="numbersLabel">对照两稿的数值与样本线索</span></label>
+          <label><input type="checkbox" id="doDoctor"><span id="doctorLabel">诊断本次提供的材料</span></label>
+        </details>
+        <details class="suboptions" id="manualCheck">
+          <summary id="manualTitle">另贴同范围候选稿做本地检查</summary>
+          <label class="stack"><span id="manualHint">留空时检查当前范围。手工检查不调用引擎，也不写入历史。</span>
+            <textarea rows="4" id="checkText" autocomplete="off" spellcheck="false"></textarea>
+          </label>
+        </details>
+        <p class="quiet" id="sendNotice"></p>
+        <label id="authorization"><input type="checkbox" id="authorizeRun"><span id="authorizeLabel">我确认材料可交给所选会员服务处理，并同意在本机留存本次记录。</span></label>
+        <div class="row local-actions">
+          <button type="button" class="filled" id="run" disabled>执行改稿</button>
+          <button type="button" id="stop" hidden disabled>停止</button>
+          <button type="button" id="gateCheck">检查双层门禁</button>
+        </div>
+      </div>
+      <p id="localStatus" class="message" role="status" aria-live="polite"></p>
+    </section>
+  </section>
+  <section class="sheet" aria-labelledby="previewTitle">
+    <div class="sheet-heading">
+      <div><h2 id="previewTitle">提示词预览</h2><span class="quiet" id="stamp"></span></div>
+      <button type="button" class="primary" id="copy" disabled>复制提示词</button>
+    </div>
+    <p id="copyStatus" class="message" role="status"></p>
+    <pre id="preview" dir="auto" tabindex="0"></pre>
+    <footer><span id="footnote"></span><button type="button" id="selectAll">全选文本</button></footer>
+  </section>
+</main>
+<section id="reviewSpace" class="review-space" aria-labelledby="reviewTitle" hidden>
+  <div class="row spread">
+    <div><div class="kicker" id="reviewScope"></div><h2 id="reviewTitle">改稿审阅</h2></div>
+    <button type="button" id="returnForm">返回材料 ↑</button>
+  </div>
+  <p id="reviewStatus" role="status" class="message"></p>
+  <div id="comparison"></div>
+  <div class="row fill-tools" id="fillTools" hidden>
+    <label><input type="checkbox" id="confirmed"><span id="confirmationLabel">我已核实差异与人工待确认项，确认替换这一范围。</span></label>
+    <button id="applyRevision" class="filled" type="button" disabled>回填并继续</button>
+  </div>
+  <p id="lockMessage" class="message" role="status"></p>
+  <div id="gateColumns" class="report-columns"></div>
+</section>
+<dialog id="historyDrawer" aria-labelledby="historyTitle">
+  <div class="row spread drawer-head">
+    <h2 id="historyTitle">本地运行历史</h2>
+    <button type="button" id="historyClose">关闭</button>
+  </div>
+  <p id="historyNote" class="quiet">记录保存在本机。清理记录不会清空当前输入或断开连接。</p>
+  <p id="historyStatus" class="message" role="status"></p>
+  <div id="historyList"></div>
+  <div id="historyDetail"></div>
+</dialog>
+<noscript>请启用本地 JavaScript 以使用工作台。 Enable JavaScript to compose prompts offline.</noscript>
+<script id="catalog" type="application/json">@@DATA@@</script>
+<script>@@APP@@</script>
+</body>
+</html>

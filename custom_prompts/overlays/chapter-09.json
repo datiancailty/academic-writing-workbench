@@ -1,0 +1,66 @@
+{
+  "9.1": {
+    "stage": "9",
+    "edits": [
+      {
+        "at": "p4",
+        "zh": "本任务只分拣问题和安排依赖，不直接重写全文。对未核实的解释、冲突意见和需要作者决定的取舍分别标明，不把任何一项写成已采纳。",
+        "en": "Triage issues and dependencies only. Leave the manuscript unchanged. Separate unverified interpretations, conflicting requests and decisions reserved for the author. Do not mark them as accepted."
+      }
+    ],
+    "at": "p4",
+    "options": {
+      "W4": "diagnose"
+    }
+  },
+  "9.2": {
+    "stage": "9",
+    "edits": [
+      {
+        "at": "p3",
+        "zh": "先对齐反馈、稿本和依据版本。版本漂移或授权范围不清时暂停受影响的修改，保留原文并列出需确认的差异。",
+        "en": "Match each comment to the manuscript and evidence versions. If versions differ or permission is unclear, pause the affected edit, preserve the source text and list the differences needing confirmation."
+      },
+      {
+        "at": "p4",
+        "ref": "quantity"
+      },
+      {
+        "at": "p4",
+        "ref": "formula"
+      },
+      {
+        "at": "p4",
+        "ref": "graphic"
+      },
+      {
+        "at": "p5",
+        "zh": "把关联更新列展开为受影响位置联动表，按正文、表格、图注、双语摘要、结论和回复分别登记原值或原说法、拟改内容及已更新／未获准／待核状态。只在明确授权范围内实改。未获准的关联位置仅报告影响，不将其标成已同步。",
+        "en": "Expand the linked-update column into a table covering body text, tables, captions, abstracts in both languages, conclusions and replies. For each affected location record original wording or value, proposed change and status: updated, not authorized or pending verification. Edit only within explicit authorization. For other locations report the impact without claiming synchronization."
+      }
+    ],
+    "at": "p3",
+    "options": {
+      "W1": "prose",
+      "W2": "prose",
+      "W3": "revision",
+      "W4": "prose",
+      "languageCheck": true
+    },
+    "style": "revision"
+  },
+  "9.3": {
+    "stage": "9",
+    "edits": [
+      {
+        "at": "p4",
+        "zh": "逐条用原意见短摘录、变更记录和稿内位置对应。涉及数值或范围时回查正文、表、图注、双语摘要和结论。分析尚未运行就写明计划与条件，不能把预期结果写入回复。",
+        "en": "Link each reply to a brief excerpt of the comment, a change record and a manuscript location. Cross-check numerical or scope changes in the text, tables, captions, both abstracts and conclusions. For unrun analyses, give the plan and its conditions without claiming anticipated results."
+      }
+    ],
+    "at": "p4",
+    "options": {
+      "W4": "diagnose"
+    }
+  }
+}

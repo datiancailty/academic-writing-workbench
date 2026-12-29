@@ -1,0 +1,102 @@
+{
+  "3.1": {
+    "stage": "3",
+    "edits": [
+      {
+        "at": "p3",
+        "zh": "先把主张拆成可观察指标、比较条件和最小证据单元，再为每个单元指定判据和记录位置。",
+        "en": "First decompose each claim into observable measures, comparison conditions, and minimum evidence units, then assign a decision criterion and record location to each unit."
+      },
+      {
+        "at": "p4",
+        "zh": "为关键假设列出一个竞争解释、可区分两者的观察，以及应当停止或收窄研究的问题条件。",
+        "en": "For each key hypothesis, identify a competing explanation, an observation that could distinguish them and a condition for stopping or narrowing the study."
+      }
+    ],
+    "at": "p3",
+    "options": {
+      "W4": "plan"
+    },
+    "style": "design"
+  },
+  "3.2": {
+    "stage": "3",
+    "edits": [
+      {
+        "at": "p3",
+        "zh": "让每节都有可核查的输入和输出，明确主张由哪项证据承接，并标出相邻章节之间术语、样本和结论的交接。",
+        "en": "Give each section verifiable inputs and outputs, identify the evidence carrying each claim, and mark handoffs of terms, samples, and conclusions between adjacent sections."
+      },
+      {
+        "at": "p3",
+        "zh": "将尚未完成的分析、预期结果和写作计划明确标为待完成，不能在大纲中使用已证明或已完成的表述。",
+        "en": "Mark unfinished analyses, expected results, and writing plans as pending, and do not describe them as demonstrated or completed in the outline."
+      }
+    ],
+    "at": "p3",
+    "options": {
+      "W4": "plan"
+    },
+    "style": "design"
+  },
+  "3.3": {
+    "stage": "3",
+    "edits": [
+      {
+        "at": "p4",
+        "zh": "按主张逐条判断。证据与多种解释都相容时只能记为相符，写明要排除的反例及所需观察。",
+        "en": "Classify each claim separately. If multiple explanations fit, mark the evidence as consistent only and describe an observation that could rule out a competing explanation."
+      },
+      {
+        "at": "p4",
+        "zh": "把无显著差异与等效或无效分开，若要作等效判断，先列出预先设定的界值和适用分析。",
+        "en": "Distinguish a nonsignificant difference from equivalence or no effect, and state the prespecified margin and applicable analysis before making an equivalence judgment."
+      }
+    ],
+    "at": "p4",
+    "options": {
+      "W4": "plan"
+    },
+    "style": "design"
+  },
+  "3.4": {
+    "stage": "3",
+    "edits": [
+      {
+        "at": "p4",
+        "zh": "每项贡献都链接到具体结果、对照或推导，若证据只支持关联或局部场景，就收窄措辞和适用范围。",
+        "en": "Link every contribution to a specific result, comparison, or derivation, and narrow the wording and scope when the evidence supports only an association or a local setting."
+      },
+      {
+        "at": "p4",
+        "zh": "把不利结果、无效或矛盾证据放在对应主张旁说明其影响，不以未经证据支持的机制或低成本假设弥补。",
+        "en": "State the impact of adverse, null, or contradictory evidence beside the relevant claim, and do not compensate with unsupported mechanisms or cost assumptions."
+      }
+    ],
+    "at": "p4",
+    "options": {
+      "W4": "plan"
+    },
+    "style": "design"
+  },
+  "3.5": {
+    "stage": "3",
+    "edits": [
+      {
+        "at": "p4",
+        "zh": "分别核对取得、分析、保存和公开的授权状态，任何一项缺少记录都标为待处理，不用其他许可替代。",
+        "en": "Check permissions for acquisition, analysis, storage, and disclosure separately, mark any undocumented item as outstanding, and do not substitute one permission for another."
+      },
+      {
+        "at": "p4",
+        "zh": "把预先确定的假设、指标和解释规则与看过结果后形成的探索分开记录，并注明每次变更的原因。",
+        "en": "Record prespecified hypotheses, measures, and interpretive rules separately from explorations formed after seeing results, and give the reason for each change."
+      }
+    ],
+    "at": "p4",
+    "options": {
+      "W4": "plan"
+    },
+    "style": "design"
+  }
+}

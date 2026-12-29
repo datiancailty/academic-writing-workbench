@@ -1,0 +1,66 @@
+{
+  "10.1": {
+    "stage": "10",
+    "edits": [
+      {
+        "at": "p3",
+        "zh": "以接收稿为基线，按页、栏、行或短摘录配对两版，核对断行、表头跨页、脚注、图题与编号指向。按最终尺寸查图件清晰度、字体替换和裁切。",
+        "en": "Use the accepted manuscript as baseline. Pair the two versions by page, column, line or brief excerpt. Check line breaks, continued table headers, footnotes, captions and numbering. Inspect resolution, font substitutions and clipping at final size."
+      },
+      {
+        "at": "p3",
+        "ref": "quantity"
+      },
+      {
+        "at": "p3",
+        "ref": "formula"
+      },
+      {
+        "at": "p3",
+        "ref": "graphic"
+      },
+      {
+        "at": "p4",
+        "ref": "sync"
+      },
+      {
+        "at": "p4",
+        "zh": "标出小数点、负号、希腊字母和字体替换造成的语义变化。未经作者和编辑确认，只列询问稿，不自行改定。",
+        "en": "Identify semantic changes from decimal points, minus signs, Greek letters or font substitutions. Draft queries only until the author and editor confirm the change."
+      }
+    ],
+    "at": "p3",
+    "options": {
+      "W4": "records"
+    }
+  },
+  "10.2": {
+    "stage": "10",
+    "edits": [
+      {
+        "at": "p3",
+        "zh": "逐件注明版本标识、来源、运行依赖、授权人及可访问范围。分开记录存档与再分发许可，限制性材料说明申请条件。移除姓名后，仍须评估日期、位置和罕见属性组合造成的重识别风险。",
+        "en": "For each item record version, provenance, dependencies, authorizing party and permitted audience. Separate archiving from redistribution rights and give request conditions for controlled materials. Assess re-identification from dates, locations and rare combinations even after names are removed."
+      }
+    ],
+    "at": "p3",
+    "options": {
+      "W4": "records"
+    },
+    "style": "archive"
+  },
+  "10.3": {
+    "stage": "10",
+    "edits": [
+      {
+        "at": "p3",
+        "zh": "先将已发表版本与保留的旧版和修改记录逐项比对，必要时复核受影响的计算或图表，再分别写明已确认影响、待核问题和所需材料，不预先判断应否更正或撤稿。",
+        "en": "First compare the published version with preserved earlier versions and the change record, and recheck affected calculations or figures when feasible. Then separate confirmed effects, unresolved questions, and required materials without deciding in advance whether a correction or retraction is warranted."
+      }
+    ],
+    "at": "p3",
+    "options": {
+      "W4": "records"
+    }
+  }
+}

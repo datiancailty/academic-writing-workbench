@@ -1,0 +1,62 @@
+{
+  "8.1": {
+    "stage": "8",
+    "edits": [
+      {
+        "at": "p3",
+        "zh": "保留原始文章号、电子定位号和页码范围的原貌，不把文章号扩写成页码。字段冲突时并列呈现并标为待核实。",
+        "en": "Preserve article numbers, e-locators, and page ranges exactly as supplied, and never expand an article number into page numbers. Present conflicting fields side by side and mark them for verification."
+      }
+    ],
+    "at": "p3",
+    "options": {
+      "W4": "submission"
+    },
+    "style": "submission"
+  },
+  "8.2": {
+    "stage": "8",
+    "edits": [
+      {
+        "at": "p3",
+        "zh": "从已读栏目要求中选一处与核心发现直接相关的契合点。区分稿件的实际贡献和希望编辑考虑的理由，作者须先确认一稿多投、预印本和利益冲突等适用声明。只起草，不发送。",
+        "en": "Connect the main finding to one relevant criterion from the section guidance actually read. Separate the paper’s contribution from the case for editorial consideration. Obtain author confirmation for any applicable statements on concurrent submissions, preprints or conflicts. Draft only."
+      }
+    ],
+    "at": "p3",
+    "options": {
+      "W4": "submission"
+    },
+    "style": "submission"
+  },
+  "8.3": {
+    "stage": "8",
+    "edits": [
+      {
+        "at": "p4",
+        "zh": "把要求定位到官网版本和实际条款。匿名稿还要核对文件属性、修订痕迹、致谢、自引语气与补充文件能否组合识别作者。未发现姓名不能证明获得公开许可。",
+        "en": "Locate requirements in the applicable version of the official guidance. Check file properties, revisions, acknowledgments, self-citations and supplements together for indirect identification. An absence of names supplies no evidence of permission to disclose."
+      }
+    ],
+    "at": "p4",
+    "options": {
+      "W4": "submission"
+    },
+    "style": "submission"
+  },
+  "8.4": {
+    "stage": "8",
+    "edits": [
+      {
+        "at": "p3",
+        "zh": "贡献分类只描述已确认的工作，不据此推定作者资格、名单或排序。AI 使用披露应依据实际用途和核查记录，不能用检测分数替代，也不得把受限材料写成可公开共享。",
+        "en": "Use contribution categories only to describe confirmed work, not to infer authorship eligibility, the author list, or its order. Base AI-use disclosure on actual uses and checking records, never on a detection score, and do not describe restricted materials as openly shareable."
+      }
+    ],
+    "at": "p3",
+    "options": {
+      "W4": "submission"
+    },
+    "style": "submission"
+  }
+}

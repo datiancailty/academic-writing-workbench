@@ -1,0 +1,142 @@
+{
+  "scope": {
+    "journal": {
+      "zh": "把候选问题收窄到一篇论文可验证的主比较，说明必要代价。",
+      "en": "Limit the question to one comparison a single paper can test and identify the costs involved."
+    },
+    "thesis": {
+      "zh": "说明各子问题如何分章回答，避免章节只能靠重复背景衔接。",
+      "en": "Map subquestions to chapters and explain how the answers connect beyond shared background."
+    },
+    "review": {
+      "zh": "先判断问题适合哪类综述，缺检索和筛选记录只提出方案。",
+      "en": "Identify the appropriate review type. Without search and screening records, propose a plan only."
+    }
+  },
+  "sources": {
+    "journal": {
+      "zh": "围绕最接近的可比工作，指出主要差异和换来的代价。",
+      "en": "Identify the closest comparable study, the main difference and its cost."
+    },
+    "thesis": {
+      "zh": "区分全篇共用的研究脉络与各章独有的证据缺口。",
+      "en": "Distinguish the shared literature base from evidence gaps specific to each chapter."
+    },
+    "review": {
+      "zh": "按研究设计和人群标明异质性，口径不相容时分组叙述。",
+      "en": "Describe heterogeneity by design and population. Discuss incompatible measures separately."
+    }
+  },
+  "design": {
+    "journal": {
+      "zh": "指出主对照所需的最低条件和可接受的资源成本。",
+      "en": "Specify the minimum conditions and resource costs of the primary comparison."
+    },
+    "thesis": {
+      "zh": "给出各章共用定义和样本沿用关系，注明新增数据的边界。",
+      "en": "Trace shared definitions and sample reuse across chapters and delimit newly introduced data."
+    },
+    "review": {
+      "zh": "说明双重筛选、分歧处理和质量评价是否有记录，不把计划写成已执行。",
+      "en": "Identify records of duplicate screening, adjudication and appraisal, distinguishing plans from completed steps."
+    }
+  },
+  "evidence": {
+    "journal": {
+      "zh": "优先核对支撑主要贡献的主表、对照与代价。",
+      "en": "Prioritize the main table, comparator and costs supporting the central contribution."
+    },
+    "thesis": {
+      "zh": "跨章回查同一指标的符号、单位、样本流转和版本。",
+      "en": "Trace each shared measure’s symbol, unit, sample flow and version across chapters."
+    },
+    "review": {
+      "zh": "记录异质性和不可合并的原因，避免直接汇总不同分母。",
+      "en": "Record heterogeneity and barriers to pooling. Keep incompatible denominators separate."
+    }
+  },
+  "draft": {
+    "journal": {
+      "zh": "围绕一项核心贡献安排主对照，代价有依据时一并交代。",
+      "en": "Organize the main comparison around one contribution and report documented costs."
+    },
+    "thesis": {
+      "zh": "指明本节回答的前文章节问题和它为后文提供的依据。",
+      "en": "Identify the earlier chapter question addressed here and what this section establishes for later chapters."
+    },
+    "review": {
+      "zh": "把检索所得、筛选结果和综合解释分开，按异质性限定结论。",
+      "en": "Separate search yields, screening decisions and synthesis. Limit conclusions according to heterogeneity."
+    }
+  },
+  "edit": {
+    "journal": {
+      "zh": "压缩优先从旁支背景入手，保留主比较的条件和代价。",
+      "en": "Shorten peripheral background first, keeping the main comparison’s conditions and costs."
+    },
+    "thesis": {
+      "zh": "留意跨章同义异名、样本基数和回指对象，缺章不推断。",
+      "en": "Check terminology, sample bases and cross-references across supplied chapters only."
+    },
+    "review": {
+      "zh": "保留检索与筛选事实，不能把研究间差异润色为一致结论。",
+      "en": "Preserve search and screening facts. Retain differences between studies in the synthesis."
+    }
+  },
+  "audit": {
+    "journal": {
+      "zh": "优先标出主结论与核心对照不匹配的地方，别漏掉代价。",
+      "en": "Prioritize mismatches between the main claim and comparator, including omitted costs."
+    },
+    "thesis": {
+      "zh": "按开篇问题、实证章证据和末章结论回查，标出实际可查范围。",
+      "en": "Trace the opening question to the empirical chapters and final conclusions within available material."
+    },
+    "review": {
+      "zh": "查找筛选轨迹和异质性处理的依据，缺记录时降低综述类型断言。",
+      "en": "Check the screening trail and treatment of heterogeneity. Narrow review-type claims if records are missing."
+    }
+  },
+  "submission": {
+    "journal": {
+      "zh": "以对应稿型的现行条款为准，条件不明的项目请作者确认。",
+      "en": "Use current instructions for the article type. Refer unclear requirements to the author."
+    },
+    "thesis": {
+      "zh": "区分学位论文、已刊章节和本次单独投稿所需的授权。",
+      "en": "Distinguish permissions for the dissertation, published chapters and this submission."
+    },
+    "review": {
+      "zh": "仅在实际适用时核对综述清单、检索附件与登记信息。",
+      "en": "Check review checklists, search supplements and registration details only where applicable."
+    }
+  },
+  "revision": {
+    "journal": {
+      "zh": "分清直接影响核心贡献的意见与可另行处理的扩展建议。",
+      "en": "Separate comments affecting the central contribution from optional extensions."
+    },
+    "thesis": {
+      "zh": "核对变更对其他章的样本口径、编号与末章归纳的影响。",
+      "en": "Check effects on sample definitions, numbering and synthesis in other chapters."
+    },
+    "review": {
+      "zh": "涉及纳排变化时追溯筛选计数、证据表和综合结论。",
+      "en": "If eligibility changes, trace screening counts, evidence tables and synthesis."
+    }
+  },
+  "archive": {
+    "journal": {
+      "zh": "标明正式稿、补充材料与必要更正各自的版本边界。",
+      "en": "Distinguish versions of the article, supplements and any necessary correction."
+    },
+    "thesis": {
+      "zh": "分清学位归档稿与单独发表章节的版本和权利范围。",
+      "en": "Distinguish the versions and rights of the archived thesis and published chapters."
+    },
+    "review": {
+      "zh": "逐项对照检索式、筛选表、证据提取表和综述版本。",
+      "en": "Match queries, screening logs and extraction sheets to the correct review version."
+    }
+  }
+}

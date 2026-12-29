@@ -1,0 +1,18 @@
+{
+  "quantity": {
+    "zh": "每个值都要对上对象、时段、情景、单位和分母。分清百分比与百分点、标准差（SD）与标准误（SE）、容积与流率及累计量、实测与模拟。",
+    "en": "Match each value to its subject, period, scenario, unit and denominator. Distinguish percentages from percentage points, SD from SE, volume from flow rate and cumulative amount, and observations from simulations."
+  },
+  "formula": {
+    "zh": "涉及公式时，逐项核对符号定义和上下标、分母非零条件、量纲与可编辑性，缺源式就标待核。",
+    "en": "For equations, check symbol definitions, subscripts and superscripts, nonzero denominators, dimensions and editability. Flag missing source equations for review."
+  },
+  "graphic": {
+    "zh": "对照原图检查坐标截断、轴单位、图例和灰度及色盲可读性。仅有图注时注明原图未查。",
+    "en": "Inspect the original graphic for truncated axes, axis units, legends, and legibility in grayscale and for color-blind readers. With only a caption, record the graphic as uninspected."
+  },
+  "sync": {
+    "zh": "依据变动时，联查正文、表格、图注、双语摘要、结论与回复，在受影响处逐一记为已更新、未获准或待核。只有实际改动有记录时才能写已更新。",
+    "en": "When evidence changes, trace the text, tables, captions, abstracts in both languages, conclusions and replies. Mark each affected location updated, not authorized or pending verification. Only recorded changes count as updated."
+  }
+}

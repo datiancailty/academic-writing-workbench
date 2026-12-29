@@ -1,0 +1,76 @@
+{
+  "2.1": {
+    "stage": "2",
+    "edits": [
+      {
+        "at": "p4",
+        "zh": "为候选来源留一条可复查记录，包含作者、年份与版本、实际打开的层级、可支持的具体句子及位置。只有检索线索时，列待查问题，不推断研究结论。",
+        "en": "Keep a retrievable record of the author, year and version, the material actually opened, and the specific sentence it supports with a locator. For search leads alone, list questions to verify without inferring findings."
+      },
+      {
+        "at": "p6",
+        "zh": "给出一条针对主要假设的反例检索式，说明会用哪些条件排除貌似相关的结果。",
+        "en": "Include one query that could disconfirm the main hypothesis and say which criteria would exclude superficially relevant hits."
+      }
+    ],
+    "at": "p4",
+    "options": {
+      "W4": "sources"
+    },
+    "style": "sources"
+  },
+  "2.2": {
+    "stage": "2",
+    "edits": [
+      {
+        "at": "p3",
+        "zh": "建立逐项证据矩阵，为每个比较判断标注来源、章节或页码以及证据层级，缺少全文的位置留作待核查。",
+        "en": "Build an itemized evidence matrix that marks the source, section or page, and evidence level for each comparison, leaving locations without full text for verification."
+      },
+      {
+        "at": "p4",
+        "zh": "把分歧拆成对象、测量、样本、方法或条件差异，并将材料明确写出的限制、据此形成的假设和仍需检索的缺口分开。",
+        "en": "Attribute disagreements to differences in objects, measurement, samples, methods, or conditions, and separate stated limitations, resulting hypotheses, and gaps that still require searching."
+      }
+    ],
+    "at": "p3",
+    "options": {
+      "W4": "sources"
+    },
+    "style": "sources"
+  },
+  "2.3": {
+    "stage": "2",
+    "edits": [
+      {
+        "at": "p3",
+        "zh": "同类结果的引导语每段至多出现一次。将可比研究合写，紧接着指出反例，或说明样本与测量口径为何不足以比较。",
+        "en": "Use at most one lead-in for findings of the same kind per paragraph. Synthesize comparable studies, then identify counterexamples or explain which sampling or measurement differences preclude comparison."
+      },
+      {
+        "at": "p4",
+        "zh": "逐句核对来源身份与版本、实读层级、支持该句的原文位置。缺筛选记录时按一般相关工作组织，标明当前证据无法覆盖的范围。",
+        "en": "Check the identity and version of each source, how much was read and the passage supporting each claim. If screening records are missing, write conventional related work and state the limits of coverage."
+      },
+      {
+        "at": "f0",
+        "zh": "（据此决定哪些专业概念需要解释）",
+        "en": "(use this audience to decide which concepts need explanation)",
+        "occurrence": 1
+      },
+      {
+        "at": "f1",
+        "zh": "（只约束相关工作正文的篇幅与语言）",
+        "en": "(apply the length and language requirements to the related-work prose only)",
+        "occurrence": 2
+      }
+    ],
+    "at": "p3",
+    "options": {
+      "W1": "prose",
+      "W2": "prose",
+      "W4": "sources"
+    },
+    "style": "sources"
+  }
+}

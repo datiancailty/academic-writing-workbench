@@ -1,0 +1,189 @@
+{
+  "5.1": {
+    "stage": "5",
+    "edits": [
+      {
+        "at": "p3",
+        "zh": "先在大纲中划清本节的起止问题，给每项必需论据找一个材料位置。应由相邻章节承担的推理只保留必要的前后指引。",
+        "en": "Use the outline to define where this section starts and ends, and locate each essential piece of evidence. Refer briefly to arguments that belong in neighboring sections."
+      },
+      {
+        "at": "p3",
+        "zh": "每段只推进一个可核查关系，完成后核对主张、证据和大纲位置是否一一对应。",
+        "en": "Let each paragraph advance one verifiable relationship, then check that claims, evidence, and outline locations correspond one to one."
+      }
+    ],
+    "at": "p3",
+    "options": {
+      "W1": "prose",
+      "W2": "prose",
+      "W3": "style",
+      "W4": "methods",
+      "languageCheck": true
+    },
+    "style": "draft"
+  },
+  "5.2": {
+    "stage": "5",
+    "edits": [
+      {
+        "at": "p3",
+        "zh": "为每个关键步骤标出实际输入、处理动作和输出，保留记录中的版本与时间状态，并区分已实施步骤和建议改进。",
+        "en": "For each key step, state the actual input, processing action, and output, preserve the recorded version and time status, and distinguish implemented steps from proposed improvements."
+      },
+      {
+        "at": "p3",
+        "zh": "缺失的参数、样本、步骤或审批记录单列为未提供，不能用常见做法或推测补齐。",
+        "en": "List missing parameters, samples, steps, or approval records as unavailable, and do not fill them from common practice or conjecture."
+      }
+    ],
+    "at": "p3",
+    "options": {
+      "W1": "prose",
+      "W2": "prose",
+      "W4": "methods",
+      "languageCheck": true
+    },
+    "style": "draft"
+  },
+  "5.3": {
+    "stage": "5",
+    "edits": [
+      {
+        "at": "p3",
+        "zh": "用一条可核实的证据链连接背景、未决问题、方法和结果，每项贡献都指向正文中的实际分析或结果位置。",
+        "en": "Connect the background, unresolved question, methods, and results through a verifiable evidence chain, with each contribution pointing to an actual analysis or result in the paper."
+      },
+      {
+        "at": "p3",
+        "zh": "将相关研究的限制、本文要检验的缺口和未验证机制分开写，缺少来源或结果时收窄主张，不以未提及内容断言重要性。",
+        "en": "Separate limitations of prior work, the gap this paper will test, and unverified mechanisms, narrowing claims when sources or results are missing rather than inferring importance from omission."
+      }
+    ],
+    "at": "p3",
+    "options": {
+      "W1": "prose",
+      "W2": "prose",
+      "W4": "prose",
+      "languageCheck": true
+    },
+    "style": "draft"
+  },
+  "5.4": {
+    "stage": "5",
+    "edits": [
+      {
+        "at": "p3",
+        "zh": "每组主比较把收益和代价并列，给出各自的基线与实际观察范围。",
+        "en": "Pair the gain and cost of each main comparison with their respective baselines and observed ranges."
+      },
+      {
+        "at": "p4",
+        "ref": "quantity"
+      },
+      {
+        "at": "p4",
+        "zh": "两比例相减按百分点写，相对变化须以非零基线为分母并注明方向。资料未给误差定义时不自行解释。",
+        "en": "Report the difference between two percentages in percentage points. For relative change, state the direction and use a nonzero baseline as denominator. Do not infer an undefined error measure."
+      },
+      {
+        "at": "p4",
+        "ref": "formula"
+      },
+      {
+        "at": "p5",
+        "ref": "graphic"
+      },
+      {
+        "at": "p5",
+        "ref": "sync"
+      }
+    ],
+    "at": "p3",
+    "options": {
+      "W1": "prose",
+      "W2": "prose",
+      "W4": "prose",
+      "languageCheck": true
+    },
+    "style": "draft"
+  },
+  "5.5": {
+    "stage": "5",
+    "edits": [
+      {
+        "at": "p3",
+        "zh": "先逐项对应结果与研究问题，再分别说明外推、因果解释、复现和应用限制，避免用同一限制笼统覆盖不同结论。",
+        "en": "Map results to research questions one by one, then state separate limits on generalization, causal interpretation, reproduction, and application rather than using one broad limitation for different conclusions."
+      },
+      {
+        "at": "p3",
+        "zh": "只有数据同时支持收益和代价时才写权衡，否则将机制或后续工作标为待验证建议。",
+        "en": "Describe a tradeoff only when the data support both the benefit and the cost, and otherwise label the mechanism or follow-up as a proposal requiring verification."
+      }
+    ],
+    "at": "p3",
+    "options": {
+      "W1": "prose",
+      "W2": "prose",
+      "W4": "prose",
+      "languageCheck": true
+    },
+    "style": "draft"
+  },
+  "5.6": {
+    "stage": "5",
+    "edits": [
+      {
+        "at": "p3",
+        "zh": "结论中的每个判断都应能在正文结果或分析中找到对应位置，并保留关键限定和研究对象范围。",
+        "en": "Every conclusion should map to a location in the paper's results or analysis while retaining the key qualifications and study population or setting."
+      },
+      {
+        "at": "p3",
+        "zh": "若证据仅支持关联或局部条件，结论使用相应强度并明确不适用的情形，不以未来工作扩展当前发现。",
+        "en": "When the evidence supports only an association or local conditions, match the strength of the conclusion and state where it does not apply instead of extending the finding through future work."
+      }
+    ],
+    "at": "p3",
+    "options": {
+      "W1": "prose",
+      "W2": "prose",
+      "W4": "prose",
+      "languageCheck": true
+    },
+    "style": "draft"
+  },
+  "5.7": {
+    "stage": "5",
+    "edits": [
+      {
+        "at": "p3",
+        "zh": "摘要须能独立读懂，缩写首次出现时解释。先满足目标字数和结构硬限制，压缩背景也要保留主要比较的对象、分母、幅度与限制。逐句回查正文，双语版本的样本、方向和结论强度要相同。",
+        "en": "Make the abstract self-contained and expand abbreviations on first use. Honor mandatory length and structure, shortening background before dropping the population, denominator, effect size or limits of the main comparison. Trace each sentence to the body and match samples, directions and claim strength across languages."
+      }
+    ],
+    "at": "p3",
+    "options": {
+      "W1": "prose",
+      "W2": "prose",
+      "W4": "prose",
+      "languageCheck": true
+    }
+  },
+  "5.8": {
+    "stage": "5",
+    "edits": [
+      {
+        "at": "p3",
+        "zh": "逐题划出对象、关系和范围，去掉无法区分研究内容的口号动词、先否后肯套式和空泛修饰。保留正式术语、规范名称或必要引文。相关关系不能用因果动词，局部样本不能泛称总体。",
+        "en": "Identify the subject, relationship and scope of each candidate. Remove slogan-like verbs, reflexive contrasts and vague modifiers that add no distinction. Preserve technical terms, official names and required quotations. Use associational verbs for correlations and limit population claims to the sample studied."
+      }
+    ],
+    "at": "p3",
+    "options": {
+      "W1": "title",
+      "W4": "title"
+    }
+  }
+}

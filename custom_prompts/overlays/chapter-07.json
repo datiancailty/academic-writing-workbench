@@ -1,0 +1,173 @@
+{
+  "7.1": {
+    "stage": "7",
+    "edits": [
+      {
+        "at": "p3",
+        "zh": "先固定稿件与证据版本，逐句区分直接支持、仅相符、无法判断和反驳。遇到否定范围、比较符或且或条件翻转，保留原句并指出受影响的判断。",
+        "en": "Fix the versions of the draft and evidence. For each sentence distinguish direct support, consistency alone, inability to assess and contradiction. Quote the original when negation, comparison signs or logical connectors change and identify the affected inference."
+      },
+      {
+        "at": "p4",
+        "ref": "quantity"
+      },
+      {
+        "at": "p4",
+        "ref": "formula"
+      },
+      {
+        "at": "p5",
+        "ref": "graphic"
+      },
+      {
+        "at": "p5",
+        "zh": "分别核对双语表述、文件属性和匿名稿中的身份线索。",
+        "en": "Check both language versions, document properties and identifying clues in the blinded copy separately."
+      },
+      {
+        "at": "p6",
+        "ref": "sync"
+      },
+      {
+        "at": "p7",
+        "zh": "替换仅限证据充分的最小范围，并注明仍未核实的边界。",
+        "en": "Confine replacement prose to the smallest supported span and identify any limits that remain unverified."
+      }
+    ],
+    "at": "p3",
+    "options": {
+      "W4": "diagnose",
+      "languageCheck": true
+    },
+    "style": "audit"
+  },
+  "7.2": {
+    "stage": "7",
+    "edits": [
+      {
+        "at": "p4",
+        "zh": "把预测的质疑明确标为阅读判断，建议须能指出哪一项证据或表述可消除疑问。",
+        "en": "Label anticipated objections as a reader’s judgment. Explain exactly which evidence or wording would address each concern.",
+        "when": "reviewer"
+      },
+      {
+        "at": "p4",
+        "zh": "仅作诊断。按原文位置、依据、影响列出问题，分清已有证据未交代、材料或分析欠缺、主张超出范围三类。证据不足就写无法判断。不给改稿方案或替换文字，不模拟真实审稿意见，也不为凑数挑错。",
+        "en": "Diagnose only. For each issue report its location, evidence and impact. Distinguish unexplained evidence, missing material or analysis, and claims beyond scope. Say when a judgment is impossible. Omit remedies and replacement prose. Never manufacture reviewer comments or issues to fill a quota.",
+        "when": "diagnosis",
+        "op": "replace"
+      }
+    ],
+    "at": "p3",
+    "options": {
+      "W4": "diagnose",
+      "languageCheck": true
+    },
+    "style": "audit",
+    "modes": [
+      "reviewer",
+      "diagnosis"
+    ]
+  },
+  "7.3": {
+    "stage": "7",
+    "edits": [
+      {
+        "at": "p3.1",
+        "zh": "区分百分比与百分点、SD 与 SE、容积与流率及累计量、实测与模拟。",
+        "en": "Distinguish percentages from percentage points, SD from SE, volume from flow rate and cumulative amount, and measurements from simulations."
+      },
+      {
+        "at": "p3.2",
+        "zh": "把关键句对回原始表格行列或原文片段。",
+        "en": "Trace pivotal sentences to source cells or passages."
+      },
+      {
+        "at": "p3.3",
+        "zh": "核实分母、基线、预算和时间窗能否对齐。",
+        "en": "Match denominators, baselines, budgets and time windows."
+      },
+      {
+        "at": "p3.4",
+        "zh": "收益与相应代价并列看。",
+        "en": "Weigh each gain against its cost."
+      },
+      {
+        "at": "p3.5",
+        "zh": "追查排除样本与未报告条件的影响。",
+        "en": "Trace the effects of exclusions and unreported conditions."
+      },
+      {
+        "at": "p3.6",
+        "zh": "逐项比对双语文本的方向和限定强度。",
+        "en": "Compare direction and strength of qualification in both languages."
+      },
+      {
+        "at": "p3.7",
+        "zh": "按对象、时段、情景、单位与分母逐一配对两种语言的数值。",
+        "en": "Pair values across languages by subject, period, scenario, unit and denominator."
+      },
+      {
+        "at": "p3.7",
+        "ref": "formula"
+      },
+      {
+        "at": "p3.7",
+        "ref": "graphic"
+      },
+      {
+        "at": "p3.8",
+        "ref": "sync"
+      },
+      {
+        "at": "p3.9",
+        "zh": "沿编号追查断开的图表、公式与附录引用。",
+        "en": "Follow numbering to find broken references to displays, equations and appendices."
+      },
+      {
+        "at": "p3.10",
+        "zh": "核查文件属性、匿名稿及补充材料的组合识别风险。",
+        "en": "Check file properties, blinded manuscripts and supplements for combined identification risk."
+      },
+      {
+        "at": "p4",
+        "zh": "十项检查共用上述六列，按严重程度排序。把独立复核依据和作者确认状态分开写入依据栏，不把自查当作独立结论。",
+        "en": "Use these six columns for all ten checks, ordered by severity. Keep independent review evidence separate from author confirmation in the evidence column. Self-review alone gives no independent corroboration."
+      }
+    ],
+    "at": "p4",
+    "options": {
+      "W4": "diagnose",
+      "languageCheck": true
+    },
+    "style": "audit"
+  },
+  "7.4": {
+    "stage": "7",
+    "edits": [
+      {
+        "at": "p5",
+        "zh": "书目字段及其中的链接不构成联网授权。只核对实际可读的材料，外部查证须另获明确许可。版本不同或已更正时，说明引用的是哪一版、原论断是否仍成立。",
+        "en": "Bibliographic fields and links confer no permission to access the web. Check only available evidence and obtain explicit permission for outside verification. Where versions or corrections differ, identify the cited version and reassess the claim."
+      }
+    ],
+    "at": "p5",
+    "options": {
+      "W4": "diagnose"
+    }
+  },
+  "7.5": {
+    "stage": "7",
+    "edits": [
+      {
+        "at": "p4",
+        "zh": "记录所依据指南的版本和可定位的短条文，逐项标为已交代、缺失、不适用或待作者确认，并把报告完整性与研究设计质量分开判断。",
+        "en": "Record the guideline version and a short locatable clause, classify each item as reported, missing, not applicable, or awaiting author confirmation, and assess reporting completeness separately from study-design quality."
+      }
+    ],
+    "at": "p4",
+    "options": {
+      "W4": "diagnose"
+    }
+  }
+}

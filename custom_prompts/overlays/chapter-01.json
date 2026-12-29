@@ -1,0 +1,42 @@
+{
+  "1.1": {
+    "stage": "1",
+    "edits": [
+      {
+        "at": "p3",
+        "zh": "把可行性判断落实为资源、样本、时间和使用权限的逐项核对，并说明每项缺口会如何收窄研究范围。",
+        "en": "Make the feasibility assessment an itemized check of resources, sample, time, and permissions, and state how each gap would narrow the study."
+      },
+      {
+        "at": "p4",
+        "zh": "为每个方向写出至少一个可被观察结果推翻的预测和对应判据，不把可能的解释写成结论。",
+        "en": "For each direction, state at least one prediction that an observed result could disconfirm and the criterion for doing so, without presenting a possible explanation as a conclusion."
+      }
+    ],
+    "at": "p3",
+    "options": {
+      "W4": "hypothesis"
+    },
+    "style": "scope"
+  },
+  "1.2": {
+    "stage": "1",
+    "edits": [
+      {
+        "at": "p3",
+        "zh": "为每个问题配对可区分的证据和至少一个竞争解释，并说明结论不适用的样本或场景边界。",
+        "en": "Pair each question with discriminating evidence and at least one competing explanation, and state the sample or setting boundaries beyond which the conclusion does not apply."
+      },
+      {
+        "at": "p4",
+        "zh": "把候选贡献写成可核查的预期关系或变化，列出支持与证伪信号，未有结果时不使用发现性措辞。",
+        "en": "State each candidate contribution as a testable expected relation or change, list supporting and falsifying signals, and avoid discovery language before results exist."
+      }
+    ],
+    "at": "p3",
+    "options": {
+      "W4": "hypothesis"
+    },
+    "style": "scope"
+  }
+}
